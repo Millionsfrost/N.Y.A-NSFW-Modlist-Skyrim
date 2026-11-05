@@ -152,16 +152,16 @@ File: `HornyCreaturesofSkyrimSE&AE_V2-4B.7z`
 
 
 ### SLAL Billyy Animations
-URL: https://www.loverslab.com/files/file/3999-billyys-slal-animations-2026-6-4/?do=download&r=2158272&confirm=1&t=1&csrfKey=8ed14dc55b8327cec0d5fe2f1f4a999f
+URL: https://www.loverslab.com/files/file/3999-billyys-slal-animations-2026-11-4/?do=download&r=2191610&confirm=1&t=1&csrfKey=057fa2e30c7caa5cf254dafc23015a06
 
-File: `SLAL_Billyy_Animations v10.3 SE.7z`
+File: `SLAL_Billyy_Animations v10.8 SE.7z`
 
 
 
 ### SLAL Billyy Animations
-URL: https://www.loverslab.com/files/file/3999-billyys-slal-animations-2026-6-4/?do=download&r=2158273&confirm=1&t=1&csrfKey=8ed14dc55b8327cec0d5fe2f1f4a999f
+URL: https://www.loverslab.com/files/file/3999-billyys-slal-animations-2026-11-4/?do=download&r=2191611&confirm=1&t=1&csrfKey=057fa2e30c7caa5cf254dafc23015a06
 
-File: `SLSB_Billyy_Animations v10.3 Patch for P+ users (Overwrite patch Still need SLAL version).7z`
+File: `SLSB_Billyy_Animations v10.8 Patch for P+ users (Overwrite patch Still need SLAL version).7z`
 
 
 
